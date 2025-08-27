@@ -1,14 +1,82 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Team Intro Page</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Introduction</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+    h1 {
+      margin-top: 30px;
+      font-size: 2rem;
+      color: #333;
+    }
+    p {
+      margin: 5px 0;
+      font-size: 1rem;
+      color: #444;
+    }
+    .team-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 30px;
+      flex-wrap: wrap;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      width: 250px;
+    }
+    .card img {
+      border-radius: 50%;
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+    .card h2 {
+      font-size: 1.2rem;
+      margin-bottom: 5px;
+    }
+    .footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #555;
+    }
+  </style>
 </head>
 <body>
-  <h1>Welcome to the Team</h1>
-  <div>
-    <h2>Rimsha Naaz</h2>
-    <img src="rimsha.jpg" alt="Rimsha Naaz" width="200">
-    <p>Department: CSE</p>
+  <h1>👩‍💻 Team Introduction</h1>
+  <p>SCHOOL OF COMPUTER SCIENCE AND ARTIFICIAL INTELLIGENCE</p>
+  <p>DEPARTMENT OF COMPUTER SCIENCE ENGINEERING</p>
+  <p>Course: SOFTWARE ENGINEERING AND SYSTEM DESIGN (23CS201PC302)</p>
+
+  <div class="team-container">
+    <div class="card">
+      <img src="rimsha.jpg" alt="Rimsha Naaz">
+      <h2>Rimsha Naaz</h2>
+      <p>B. Tech - Computer Science</p>
+    </div>
+    <div class="card">
+      <img src="nimra.jpg" alt="Nimra">
+      <h2>Nimra</h2>
+      <p>B. Tech (Intern) - IT</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>Assignment No: 03/12 — Academic Year 2025-26</p>
+    <p>Course Coordinator: Dr. Madan Kumar</p>
   </div>
 </body>
 </html>
+
